@@ -1,0 +1,8 @@
+model_name: retail_sales_model
+default_stage_alias: candidate
+
+default_tags:
+  business_task: retail_sales_forecast
+  release_target: edge
+  feature_version: v1
+  pipeline_version: v2

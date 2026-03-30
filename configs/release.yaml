@@ -1,0 +1,11 @@
+bundle_format: directory
+target_runtime: python-sklearn
+default_alias_after_package: edge-canary
+
+bundle_files:
+  - model
+  - feature_columns.json
+  - model_signature.json
+  - metrics_summary.json
+  - dataset_lineage.json
+  - manifest.json

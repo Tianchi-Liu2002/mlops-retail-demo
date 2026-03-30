@@ -1,0 +1,12 @@
+selection_metric: RMSE
+
+thresholds:
+  max_rmse: 25.0
+  max_mae: 20.0
+  min_r2: 0.70
+  max_model_size_mb: 50.0
+  max_predict_latency_ms: 50.0
+
+comparison:
+  enable_compare_with_baseline: false
+  allowed_rmse_regression_ratio: 0.02

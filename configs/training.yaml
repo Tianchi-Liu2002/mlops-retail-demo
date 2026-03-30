@@ -1,0 +1,33 @@
+experiment_name: retail_sales_experiment
+register_name: retail_sales_model
+tracking_uri: http://127.0.0.1:5000
+
+feature_columns:
+  - price
+  - promotion
+  - ad_spend
+  - store_level
+  - holiday
+  - competitor_price
+
+label_column: sales
+
+train_test_split:
+  test_size: 0.2
+  random_state: 42
+
+candidates:
+  - run_name: forest_candidate_run
+    model_family: RandomForestRegressor
+    params:
+      n_estimators: 200
+      max_depth: 8
+      random_state: 42
+
+  - run_name: boosting_candidate_run
+    model_family: GradientBoostingRegressor
+    params:
+      n_estimators: 150
+      learning_rate: 0.05
+      max_depth: 3
+      random_state: 42
